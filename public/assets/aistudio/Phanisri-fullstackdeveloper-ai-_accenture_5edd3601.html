@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Polishetty Phani Sri - Resume</title>
+<style>
+  @page { size: A4; margin: 10mm 12mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Calibri, "Segoe UI", Arial, sans-serif;
+    font-size: 9.6pt; line-height: 1.32; color: #000; background: #e9e9e9;
+  }
+  .page {
+    width: 210mm; min-height: 297mm; margin: 20px auto; padding: 10mm 12mm;
+    background: #fff; box-shadow: 0 0 8px rgba(0,0,0,.15);
+  }
+  a { color: #2a6496; text-decoration: underline; }
+
+  .header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 8px; }
+  .header .small { font-size: 8.5pt; }
+  .name { font-size: 20pt; font-weight: 700; line-height: 1.15; margin: 1px 0 3px; }
+  .role { font-weight: 700; font-size: 9pt; }
+  .right { text-align: right; font-size: 8.5pt; line-height: 1.6; }
+
+  h2 {
+    border-top: 2px solid #000; text-align: center; font-size: 9.6pt;
+    font-weight: 700; text-transform: uppercase; padding-top: 5px; margin: 9px 0 5px;
+  }
+  .summary { margin-bottom: 4px; }
+
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .bold { font-weight: 700; }
+  .sub { font-style: italic; font-size: 8.5pt; }
+  .date { font-weight: 700; font-size: 8.5pt; }
+  .edu { margin-bottom: 3px; }
+
+  ul { padding-left: 18px; }
+  li { margin-bottom: 1.5px; }
+  .skills { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; padding: 0 22px; }
+  .skills ul { padding-left: 14px; }
+
+  .proj { margin-top: 5px; }
+  .proj-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .stack { font-style: italic; }
+  .live { font-size: 8pt; white-space: nowrap; }
+
+  .langs { display: flex; gap: 22px; padding-left: 18px; }
+
+  @media print {
+    body { background: #fff; }
+    .page { margin: 0; padding: 0; width: auto; min-height: auto; box-shadow: none; }
+    li, .proj { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div>
+      <div class="small">Email: <a href="mailto:phanisrigolla@gmail.com">phanisrigolla@gmail.com</a></div>
+      <div class="name">Polishetty Phani Sri</div>
+      <div class="role">Full Stack AI Engineer | GenAI, RAG &amp; AI Agents</div>
+      <div class="small">Linkedin: <a href="https://www.linkedin.com/in/polishetty-phani-sri-463950301/">https://www.linkedin.com/in/polishetty-phani-sri-463950301/</a></div>
+    </div>
+    <div class="right">
+      Mobile: +91 8247339055<br><br>
+      Location: Bengaluru, Karnataka 562106
+    </div>
+  </div>
+
+  <!-- SUMMARY -->
+  <h2>Professional Summary</h2>
+  <p class="summary">
+    Full Stack AI Engineer with nearly 2 years of hands-on experience, having delivered <b>10+ web applications</b> and built
+    <b>LLM-powered applications</b> end to end, from UI and APIs to cloud deployment and client-ready demos. Built a multi-channel
+    <b>RAG chatbot platform</b> using Python, OpenAI, LangChain and FAISS, containerised with Docker for Google Cloud Run, along with
+    semantic search, <b>AI agents</b> and n8n workflows. Skilled in Next.js, React.js, Python, Firebase, REST APIs, authentication and
+    payment integrations, and turns business requirements into working prototypes within a week for clients across coaching,
+    e-commerce, real estate and business services.
+  </p>
+
+  <!-- EDUCATION -->
+  <h2>Education</h2>
+  <div class="edu">
+    <div class="row"><span class="bold">Alliance University</span><span>Bengaluru, India</span></div>
+    <div class="row"><span class="sub">B.Tech. in Computer Science and Engineering; GPA: 83.1%</span><span class="date">July 2025</span></div>
+  </div>
+  <div class="edu">
+    <div class="row"><span class="bold">Sri Chaitanya Junior College</span><span>Andhra Pradesh, India</span></div>
+    <div class="row"><span class="sub">Class 12 – State Board; GPA: 95%</span><span class="date">May 2021</span></div>
+  </div>
+  <div class="edu">
+    <div class="row"><span class="bold">Nagarjuna High School</span><span>Andhra Pradesh, India</span></div>
+    <div class="row"><span class="sub">Class 10 – State Board; GPA: 95%</span><span class="date">April 2019</span></div>
+  </div>
+
+  <!-- SKILLS -->
+  <h2>Skills Summary</h2>
+  <div class="skills">
+    <ul>
+      <li><b>Frontend:</b> JavaScript (ES6+), React.js, Next.js, HTML5, CSS3, Responsive UI, Swift</li>
+      <li><b>Backend &amp; APIs:</b> Python, REST APIs, Webhooks, Firebase Auth, Google OAuth, RBAC</li>
+      <li><b>Databases:</b> Firebase Firestore, MongoDB, MySQL</li>
+      <li><b>Cloud &amp; DevOps:</b> Google Cloud Run (GCP), Firebase, Docker, Git, Vercel, Cloudinary, Razorpay, EmailJS</li>
+    </ul>
+    <ul>
+      <li><b>Generative AI &amp; LLMs:</b> OpenAI APIs, Prompt Engineering, Conversational AI, Multilingual Chatbots</li>
+      <li><b>RAG &amp; Agentic AI:</b> LangChain, RAG Pipelines, Vector Embeddings, FAISS, Semantic Search, AI Agents, n8n</li>
+      <li><b>Machine &amp; Deep Learning:</b> Scikit-learn, Random Forest, SVM, KNN, PCA, TensorFlow, Keras, CNN, VGG16</li>
+      <li><b>Data &amp; Tools:</b> Pandas, NumPy, Matplotlib, Tableau, Git, OOP</li>
+    </ul>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <h2>Work Experience</h2>
+  <div class="row">
+    <span><b>Software Development Associate</b> | <a href="https://imsolutions-dev.vercel.app/">IM Solutions</a></span>
+    <span class="bold">March 2025 – Present</span>
+  </div>
+  <ul>
+    <li>Designed, built and deployed <b>10+ full-stack web applications</b> using Next.js, React.js, Python and Firebase, owning responsive UI, REST APIs, authentication, deployment and client handover.</li>
+    <li>Engineered <b>LLM-powered conversational AI</b> using OpenAI APIs, LangChain and <b>Retrieval-Augmented Generation (RAG)</b> to answer from client documents and websites.</li>
+    <li>Built <b>semantic search</b> with vector embeddings and FAISS to retrieve information by meaning rather than keywords.</li>
+    <li>Developed <b>AI agents and n8n workflows</b> automating lead capture, lead scoring and appointment booking, exposed through RESTful APIs for enterprise applications.</li>
+    <li>Developed an Enterprise Learning Management Platform using Next.js and Cloudinary for course management, content delivery and learning.</li>
+    <li>Created dashboards to monitor chatbot performance, AI workflows and operational metrics.</li>
+    <li>Turned client business requirements into <b>working prototypes and client-ready demos within a week</b>.</li>
+  </ul>
+
+  <!-- PROJECTS -->
+  <h2>Professional Projects – IM Solutions</h2>
+
+  <div class="proj">
+    <div class="proj-head"><span><b>AI Business Knowledge Chatbot Platform (RAG + Agents)</b> | <span class="stack">Full Stack – Python, OpenAI, LangChain, FAISS, Docker, Google Cloud Run, Razorpay</span></span></div>
+    <ul>
+      <li>Built the Python backend and web dashboard for a <b>RAG chatbot</b> that answers from business documents and websites, replies in the visitor's language and <b>hands over to a human agent</b> with an AI-generated conversation summary.</li>
+      <li>Integrated website chat, WhatsApp, Messenger, Instagram, Telegram and email through webhooks and APIs into a unified team inbox.</li>
+      <li>Containerised the platform with <b>Docker</b> for serverless deployment on <b>GCP Cloud Run</b>.</li>
+      <li>Implemented Razorpay billing with server-side signature verification, duplicate-payment protection and automated PDF invoices; secured access with email OTP, Google sign-in and role-based permissions.</li>
+    </ul>
+  </div>
+
+  <div class="proj">
+    <div class="proj-head">
+      <span><b>The Human OS</b> | <span class="stack">Full Stack Coaching Platform – Next.js, React.js, Firebase, Cloudinary</span></span>
+      <a class="live" href="https://tag-mango-olive.vercel.app/">Live Site</a>
+    </div>
+    <ul>
+      <li>Developed a premium coaching platform with a learner portal, admin dashboard, application forms and 1:1 and cohort programme configurations.</li>
+      <li>Built document upload, learner resource and content management features with responsive programme pages.</li>
+    </ul>
+  </div>
+
+  <div class="proj">
+    <div class="proj-head">
+      <span><b>Redlyn</b> | <span class="stack">Project Management Platform – Next.js, Firebase, EmailJS</span></span>
+      <a class="live" href="https://redlyn-d.vercel.app/">Live Site</a>
+    </div>
+    <ul>
+      <li>Developed a platform where teams manage projects, collect client feedback, compare website screenshots and assign tasks.</li>
+      <li>Implemented Firebase authentication, admin dashboard, team management and activity logs, with automated EmailJS notifications.</li>
+    </ul>
+  </div>
+
+  <div class="proj">
+    <div class="bold">Selected Client Projects</div>
+    <ul>
+      <li><b>Muliya – Jewellery E-commerce &amp; Admin Panel:</b> Built responsive Next.js product UI, admin panel features, API integration and deployment. <a class="live" href="https://muliya-jet.vercel.app/">Live Site</a></li>
+      <li><b>Heart of Harmony – Real Estate Website:</b> Built property and NRI-focused pages and contact forms with international country codes. <a class="live" href="https://heartofharmony.vercel.app/">Live Site</a></li>
+      <li><b>IM Solutions – Corporate Website:</b> Built Next.js sections with interactive animations, 3D-style cards and responsive layouts. <a class="live" href="https://imsolutions-dev.vercel.app/">Live Site</a></li>
+      <li><b>Velvet Chair – Salon Website:</b> Developed a responsive Next.js website with service-focused sections and custom layouts. <a class="live" href="https://velvetchair-1.vercel.app/">Live Site</a></li>
+    </ul>
+  </div>
+
+  <!-- ACADEMIC -->
+  <h2>Academic Projects</h2>
+  <div class="row">
+    <span><b>Guru-Chatra Using Swift</b> | <i>iOS App Development</i></span>
+    <span class="bold">Academic Project</span>
+  </div>
+  <ul>
+    <li>Built an iOS college portal app with course management, material uploads and face-recognition attendance for students and teachers.</li>
+    <li><b>Deep Learning-Based Brain Tumor Detection:</b> Developed a CNN/VGG16-based image classification model for tumor detection on MRI and CT images.</li>
+  </ul>
+  <!-- CERTIFICATIONS -->
+  <h2>Certifications</h2>
+  <div class="bold">Generative AI with Large Language Models</div>
+
+  <!-- LANGUAGES -->
+  <h2>Languages</h2>
+  <div class="langs"><span>• English</span><span>• Telugu</span></div>
+
+</div>
+</body>
+</html>
